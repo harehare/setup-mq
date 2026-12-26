@@ -212,7 +212,7 @@ importers:
     optionalDependencies:
       '@rollup/rollup-linux-x64-gnu':
         specifier: '*'
-        version: 5.0.2
+        version: 5.0.4
 
 packages:
 
@@ -651,12 +651,6 @@ packages:
   '@rollup/rollup-linux-s390x-gnu@5.0.4':
     resolution: {integrity: sha512-k6iyDvkFbT5cvSsIK60e3ptKdIvqdvt8yCMx3t2ruAsdAgHxUGkG9sGiA8EDvkACha8Ioeca03pwC0uYqLijXA==}
     cpu: [s390x]
-    os: [linux]
-    libc: [glibc]
-
-  '@rollup/rollup-linux-x64-gnu@5.0.2':
-    resolution: {integrity: sha512-IixmpiqkVrcnRmykMak3NJOCqSxgoQCNJVeXHIQAy5D35wQgWT8k6lManY2KMbb50wDg3AddUdV2ZVLXSdVE+w==}
-    cpu: [x64]
     os: [linux]
     libc: [glibc]
 
@@ -1385,9 +1379,6 @@ snapshots:
     optional: true
 
   '@rollup/rollup-linux-s390x-gnu@5.0.4':
-    optional: true
-
-  '@rollup/rollup-linux-x64-gnu@5.0.2':
     optional: true
 
   '@rollup/rollup-linux-x64-gnu@5.0.4':
