@@ -45,7 +45,7 @@
     "@rollup/plugin-typescript": "^12.4.0",
     "@types/node": "^26.6.12",
     "make-coverage-badge": "^1.2.0",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "rollup": "^5.0.4",
     "tslib": "^2.9.1",
